@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h1 {
+    color: darkred;
+}
+
+h2 {
+    color: black;
+}
+
+.required {
+    color: black;
+}
+
+.optional {
+    color: red;
+}
+
+.topic {
+    color: blue;
+    font-style: italic;
+}
+
+ul {
+    list-style-type: disc;
+}
+
+li.optional {
+    color: red;
+}
+
+em {
+    font-style: italic;
+}
